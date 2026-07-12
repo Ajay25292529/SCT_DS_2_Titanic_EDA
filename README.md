@@ -1,4 +1,3 @@
-# SCT_DS_2_Titanic_EDA
 # SCT_DS_2 - Titanic EDA
 
 ## Task
@@ -10,11 +9,41 @@ Perform data cleaning and Exploratory Data Analysis (EDA) on the Titanic dataset
 - Correlation heatmap of numeric features
 
 ## Visualizations
-1. Survival Count
-2. Survival by Gender
-3. Survival by Passenger Class
-4. Age Distribution
-5. Correlation Heatmap
+
+### Survival Count
+
+
+![Survival Count](survival_count.png)
+
+
+
+### Survival by Gender
+
+
+![Survival by Gender](survival_gender.png)
+
+
+
+### Survival by Passenger Class
+
+
+![Survival by Class](survival_class.png)
+
+
+
+### Age Distribution
+
+
+![Age Distribution](age_distribution.png)
+
+
+
+### Correlation Heatmap
+
+
+![Correlation Heatmap](correlation_heatmap.png)
+
+
 
 ## Key Insights
 - Females had a significantly higher survival rate than males
@@ -23,7 +52,6 @@ Perform data cleaning and Exploratory Data Analysis (EDA) on the Titanic dataset
 
 ## Files
 - `Titanic.ipynb` - Full code notebook
-- `survival_count.png`, `survival_gender.png`, `survival_class.png`, `age_distribution.png`, `correlation_heatmap.png` - Visualizations
 
 ## Tools Used
 Python, Pandas, Seaborn, Matplotlib, Google Colab
